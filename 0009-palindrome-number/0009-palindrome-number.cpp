@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        double result=0;
+        long result=0;
         int rem=0;
         int real=x;
         while(x>0){
